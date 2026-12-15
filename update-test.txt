@@ -1,0 +1,3 @@
+AutoUpdateLab update test
+Version: 1.0.0
+Purpose: verify GitHub upload and update flow.
